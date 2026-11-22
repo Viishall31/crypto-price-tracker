@@ -18,7 +18,8 @@
   "scripts": {
     "start": "react-scripts start",
     "build:css": "npx tailwindcss -i ./src/index.css -o ./public/dist/output.css",
-    "build": "npm run build:css && react-scripts build"
+    "build": "npm run build:css && react-scripts build",
+    "test": "react-scripts test --watchAll=false"
   },
   "browserslist": {
     "production": [
